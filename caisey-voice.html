@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Clare Wilson’s tone-of-voice evaluation, UK user research and AI-assisted analysis for Caisey.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#f6f4ec">
+    <title>
+      Defining and testing Caisey’s voice — Clare Wilson
+    </title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/main.js" defer>
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">
+      Skip to content
+    </a>
+    <header class="site-header wrap">
+      <a class="wordmark" href="index.html">
+        Clare Wilson
+        <span>
+          Content design
+          &amp;
+          strategy
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">
+          Selected work
+        </a>
+        <a href="index.html#about">
+          About
+        </a>
+        <a href="index.html#contact">
+          Contact
+          <span aria-hidden="true">
+            ↗
+          </span>
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="case-hero wrap">
+        <a class="back-link" href="index.html#ai-work">
+          <span aria-hidden="true">
+            ←
+          </span>
+          Shaping useful AI experiences
+        </a>
+        <p class="eyebrow">
+          03 / ClearScore · Caisey
+        </p>
+        <h1>
+          Defining and testing Caisey’s voice.
+        </h1>
+        <p class="lead">
+          I translated content judgement into testable rules, developed and tested a tone-of-voice
+          evaluator, and worked on the chatbot’s system prompt.
+        </p>
+        <ul class="tags" aria-label="Areas of practice">
+          <li>
+            Evaluation design
+          </li>
+          <li>
+            System prompts
+          </li>
+          <li>
+            Research
+          </li>
+        </ul>
+      </section>
+      <div class="case-meta wrap">
+        <dl>
+          <div>
+            <dt>
+              My role
+            </dt>
+            <dd>
+              Principal Content Designer
+            </dd>
+          </div>
+          <div>
+            <dt>
+              My contribution
+            </dt>
+            <dd>
+              Rules, datasets, judge development and prompt work
+            </dd>
+          </div>
+          <div>
+            <dt>
+              Current research
+            </dt>
+            <dd>
+              UK findings drafted · review pending
+            </dd>
+          </div>
+        </dl>
+        <button class="print-button" type="button" data-print hidden>
+          Print or save as PDF
+        </button>
+      </div>
+      <nav class="case-sections wrap" aria-label="On this page">
+        <a href="#voice-problem">
+          The problem
+        </a>
+        <a href="#voice-method">
+          Building the evaluation
+        </a>
+        <a href="#voice-research">
+          Research findings
+        </a>
+        <a href="#voice-workflow">
+          AI in my workflow
+        </a>
+      </nav>
+      <section class="case-section wrap split" id="voice-problem" aria-labelledby="voice-problem-title">
+        <div>
+          <p class="eyebrow">
+            The challenge
+          </p>
+          <h2 id="voice-problem-title">
+            What does good tone look like in an unpredictable conversation?
+          </h2>
+        </div>
+        <div class="prose">
+          <p>
+            Caisey responds to questions about people’s finances. It needed a clear, consistent
+            voice across responses we could not write in advance.
+          </p>
+          <p>
+            The existing brand guidance described the desired voice, but left too much open to
+            interpretation for consistent evaluation. I needed to make the reasons behind an
+            editorial judgement explicit.
+          </p>
+          <p>
+            I built on an initial evaluation from the AI team, bringing a content-design perspective
+            to the rules and examples. Studio owned the brand voice; engineering provided the
+            supporting automation.
+          </p>
+        </div>
+      </section>
+      <section class="case-section wrap split" id="voice-method" aria-labelledby="voice-method-title">
+        <div>
+          <p class="eyebrow">
+            My approach
+          </p>
+          <h2 id="voice-method-title">
+            Build the examples and the rules together.
+          </h2>
+        </div>
+        <div class="prose">
+          <p>
+            I explored how Caisey responded, including requests to adopt novelty voices or formats,
+            and annotated examples in Langfuse. For each pass or fail, I worked on explaining why.
+          </p>
+          <p>
+            I reviewed responses with a copywriter to check that our tonal judgements aligned. That
+            helped turn individual judgement into a more consistent standard.
+          </p>
+          <p>
+            The early dataset contained many more failures than successful responses. I added edited
+            examples of acceptable responses and reviewed labels, duplication and the range of
+            scenarios, so the examples represented more than one kind of failure.
+          </p>
+          <p>
+            Writing the judge also exposed gaps in the guidance itself. Some rules needed clearer
+            wording; others needed the context of the conversation to be applied fairly.
+          </p>
+        </div>
+      </section>
+      <figure class="evaluation-model wrap">
+        <figcaption class="eyebrow">
+          The evaluation process
+        </figcaption>
+        <h2>
+          Make the judgement explicit, then test it.
+        </h2>
+        <div class="process-grid">
+          <div>
+            <span>
+              Define
+            </span>
+            <h3>
+              Rules and examples
+            </h3>
+            <p>
+              Describe what makes a response pass or fail.
+            </p>
+          </div>
+          <div>
+            <span>
+              Compare
+            </span>
+            <h3>
+              Human and judge
+            </h3>
+            <p>
+              Check agreement and look closely at the disagreements.
+            </p>
+          </div>
+          <div>
+            <span>
+              Refine
+            </span>
+            <h3>
+              The criterion and its context
+            </h3>
+            <p>
+              Change a rule, label or input when the evidence calls for it.
+            </p>
+          </div>
+        </div>
+      </figure>
+      <section class="case-section wrap split" aria-labelledby="voice-debug-title">
+        <div>
+          <p class="eyebrow">
+            Testing the evaluator
+          </p>
+          <h2 id="voice-debug-title">
+            A score is only useful if the evaluation works.
+          </h2>
+        </div>
+        <div class="prose">
+          <p>
+            Early evaluation results were unreliable. I used Claude Code to help investigate the
+            results, which exposed an input-handling problem that engineering fixed.
+          </p>
+          <p>
+            Once the results could be used, I examined disagreements between my labels and the
+            judge. Some labels needed correction. Some rules were too strict when applied to an
+            individual response without the user’s request or the wider conversation.
+          </p>
+          <p>
+            I also worked on the system prompt to guide Caisey’s behaviour, connecting the tone
+            principles in the prompt with the criteria we used to assess its responses.
+          </p>
+        </div>
+      </section>
+      <section class="case-section wrap split" id="voice-research" aria-labelledby="voice-research-title">
+        <div>
+          <p class="eyebrow">
+            Following the evidence
+          </p>
+          <h2 id="voice-research-title">
+            Did fewer thumbs-up mean people disliked the tone?
+          </h2>
+        </div>
+        <div class="prose">
+          <p>
+            After an issue with feedback logging, a four-arm production experiment examined tone
+            changes and visual components. The tone version received fewer positive reactions
+            without more negative ones. The metric could not explain why.
+          </p>
+          <p>
+            I designed and ran an unmoderated study with 30 UK ClearScore users. Across five
+            scenarios, they described and ranked 15 real Caisey replies without knowing which
+            version each came from, then explained what they would do or ask next.
+          </p>
+          <p>
+            I used Claude to help prepare the study and stimuli, analyse the responses and examine
+            production data. I set the questions and scope, challenged the interpretation and
+            reviewed the synthesis.
+          </p>
+          <p class="status-note">
+            Draft UK findings · 10 November 2026. Review and source checks are pending.
+          </p>
+        </div>
+      </section>
+      <figure class="evaluation-model wrap">
+        <figcaption class="eyebrow">
+          Draft synthesis · user testing and production checks
+        </figcaption>
+        <h2>
+          Separate perceived tone, reply preference and reaction rates.
+        </h2>
+        <div class="process-grid">
+          <div>
+            <span>
+              Perceived tone
+            </span>
+            <h3>
+              The replies often sounded similar
+            </h3>
+            <p>
+              Participants frequently described both versions in similar terms. Personalisation
+              divided opinion. This does not establish that the tones were equivalent.
+            </p>
+          </div>
+          <div>
+            <span>
+              Reply preference
+            </span>
+            <h3>
+              Content shaped people’s choices
+            </h3>
+            <p>
+              Explanations focused on specific information, scannable layout and an apparently
+              useful next step. The replies differed in content as well as wording.
+            </p>
+          </div>
+          <div>
+            <span>
+              Production checks
+            </span>
+            <h3>
+              Thumbs-up did not explain the voice
+            </h3>
+            <p>
+              The positive-reaction gap persisted. Associations with writing features varied
+              between single replies and conversations, leaving the conversation-level gap
+              unexplained.
+            </p>
+          </div>
+        </div>
+        <p class="small">
+          Scope: 30 UK participants, all frequent AI users, and 15 replies across five scenarios.
+          Fixed option order and differences in content limit conclusions about tone. The wider
+          production analysis is exploratory; its feature associations do not establish causation.
+        </p>
+      </figure>
+      <section class="case-section wrap split" id="voice-workflow" aria-labelledby="voice-workflow-title">
+        <div>
+          <p class="eyebrow">
+            AI in my own workflow
+          </p>
+          <h2 id="voice-workflow-title">
+            Product knowledge changed the analysis.
+          </h2>
+        </div>
+        <div class="prose">
+          <p>
+            Claude prepared materials, wrote analysis code and drafted the report. My questions
+            changed the work. When the first scenarios had been selected for convenient replies,
+            I asked whether they reflected what people actually asked. That led to a check of
+            question volumes and a revised scenario set.
+          </p>
+          <p>
+            The first analysis suggested that names and closing offers largely explained the
+            thumbs-up drop in single replies. I knew the control version used people’s names
+            repeatedly, so I asked for a conversation-level check. The same explanation did not
+            hold across conversations, and the conclusion was revised.
+          </p>
+          <p>
+            I also raised offers Caisey might be unable to fulfil. The follow-up found a
+            top-ranked study reply offering a reminder, and participants asking for one. This
+            raised a capability question to confirm with engineering: a popular reply can still
+            set an expectation the product cannot meet.
+          </p>
+          <p>
+            I required traceable quotes and checks against the research export. I also challenged
+            whether the production data covered the original experiment period. The reaction gap
+            held in both periods, but not every feature analysis was repeated for each period.
+            Those limits stayed in the draft.
+          </p>
+        </div>
+      </section>
+      <section class="reflection wrap">
+        <p class="eyebrow">
+          What the work established
+        </p>
+        <h2>
+          A better basis for deciding what good voice looks like.
+        </h2>
+        <p>
+          I developed testable tone criteria and an evaluator, worked on prompt guidance, and took
+          an ambiguous feedback signal into direct user research. The draft findings give us a
+          basis for discussing a more deliberate voice, personalisation across a conversation and
+          how to assess quality beyond reaction rates.
+        </p>
+        <p class="small">
+          These are draft recommendations, with review and confirmation of the prompt versions
+          and reminder capability still pending. They have not yet been adopted or measured as
+          product improvements.
+        </p>
+      </section>
+      <aside class="next-case wrap" aria-label="Related AI case study">
+        <span class="eyebrow">
+          Related AI case study
+        </span>
+        <a href="caisey-knowledge.html">
+          Making ClearScore’s content useful to Caisey
+          <span aria-hidden="true">
+            ↗
+          </span>
+        </a>
+      </aside>
+    </main>
+    <footer class="site-footer wrap">
+      <p>
+        Clare Wilson
+        <br>
+        <span>
+          Content design
+          &amp;
+          strategy
+        </span>
+      </p>
+      <a href="https://github.com/clare-wilson-content">
+        GitHub
+        <span aria-hidden="true">
+          ↗
+        </span>
+      </a>
+      <a href="#top">
+        Back to top
+        <span aria-hidden="true">
+          ↑
+        </span>
+      </a>
+    </footer>
+  </body>
+</html>
