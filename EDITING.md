@@ -48,7 +48,7 @@ The homepage’s **AI in my own practice** section links directly to `caisey-voi
 
 ## 6. Keep the AI section connected
 
-The homepage group has `id="ai-work"`. Its two links go directly to `caisey-voice.html` and `caisey-knowledge.html`. Each study links back to the group and to the other study.
+The Selected work page is `selected-work.html`. Its cards link to the individual case-study pages. The two Caisey studies are grouped in the section with `id="ai-work"`; each study links back to that group and to the other study.
 
 Keep the contributions distinct when editing: voice rules and the tone evaluator are hands-on work; the knowledge study describes an expert stakeholder role alongside engineering’s retrieval and evaluation systems.
 
