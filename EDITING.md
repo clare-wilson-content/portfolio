@@ -44,9 +44,9 @@ In `caisey-voice.html`, the UK findings are labelled as draft. Once the report i
 
 Keep the sample and study limits visible. Confirm the arm definitions and reminder capability before making final claims, and describe adopted recommendations only when a decision has been made.
 
-The `how-i-work.html` page has an **AI in my own practice** section that links directly to `caisey-voice.html#voice-workflow`. Update both summaries if the workflow example changes.
+The `how-i-work.html` page describes content standards, Plain Numbers work and design critique. Keep the image captions and notes clear about which design was a concept and what subsequently shipped.
 
-The homepage’s personal story, team feedback, work history and contact details are in `index.html`. The **More about how I work** link leads to `how-i-work.html`.
+The homepage’s personal story, team feedback, work history and contact details are in `index.html`. The **More about how I lead** link leads to `how-i-work.html`.
 
 ## 6. Keep the AI section connected
 
@@ -66,7 +66,7 @@ You can explain:
 
 - HTML provides the content and meaning.
 - CSS controls shared presentation and layout.
-- JavaScript adds the print button; it is optional.
+- The site uses HTML and CSS only; no JavaScript or build step is required.
 - Relative links make this small site portable.
 - Media queries adapt the layout to the available width and print.
 - Git records changes, making edits reviewable and reversible.
