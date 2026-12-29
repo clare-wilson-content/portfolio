@@ -44,11 +44,13 @@ In `caisey-voice.html`, the UK findings are labelled as draft. Once the report i
 
 Keep the sample and study limits visible. Confirm the arm definitions and reminder capability before making final claims, and describe adopted recommendations only when a decision has been made.
 
-The homepage’s **AI in my own practice** section links directly to `caisey-voice.html#voice-workflow`. Update both summaries if the workflow example changes.
+The `how-i-work.html` page has an **AI in my own practice** section that links directly to `caisey-voice.html#voice-workflow`. Update both summaries if the workflow example changes.
+
+The homepage’s personal story, team feedback, work history and contact details are in `index.html`. The **More about how I work** link leads to `how-i-work.html`.
 
 ## 6. Keep the AI section connected
 
-The homepage group has `id="ai-work"`. Its two links go directly to `caisey-voice.html` and `caisey-knowledge.html`. Each study links back to the group and to the other study.
+The Selected work page is `selected-work.html`. Its cards link to the individual case-study pages. The two Caisey studies are grouped in the section with `id="ai-work"`; each study links back to that group and to the other study.
 
 Keep the contributions distinct when editing: voice rules and the tone evaluator are hands-on work; the knowledge study describes an expert stakeholder role alongside engineering’s retrieval and evaluation systems.
 
